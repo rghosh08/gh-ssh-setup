@@ -18,7 +18,7 @@ pip install gh-ssh-setup
 From source:
 
 ```bash
-git clone https://github.com/rajatghosh/gh-ssh-setup
+git clone https://github.com/rghosh08/gh-ssh-setup
 cd gh-ssh-setup
 pip install -e .
 ```

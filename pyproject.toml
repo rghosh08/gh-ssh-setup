@@ -31,8 +31,8 @@ dependencies = [
 dev = ["pytest>=7", "build", "twine"]
 
 [project.urls]
-Homepage = "https://github.com/rajatghosh/gh-ssh-setup"
-Issues = "https://github.com/rajatghosh/gh-ssh-setup/issues"
+Homepage = "https://github.com/rghosh08/gh-ssh-setup"
+Issues = "https://github.com/rghosh08/gh-ssh-setup/issues"
 
 [project.scripts]
 gh-ssh-setup = "gh_ssh_setup.cli:main"
